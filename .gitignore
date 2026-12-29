@@ -1,0 +1,11 @@
+__pycache__/
+.env.*.local
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.log
+*.orig
+*.pyc
+*.swp
+*.tmp
+build/
