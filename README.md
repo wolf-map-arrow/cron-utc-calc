@@ -1,0 +1,1 @@
+Reads job schedules from a TOML config and prints the next execution minute as key=value pairs locked to UTC timestamps.
